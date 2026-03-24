@@ -1,0 +1,80 @@
+/* Matches AdminSidebarNav.module.css for uniform UI */
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 800;
+  color: #1a202c;
+  letter-spacing: -0.5px;
+}
+
+/* Sidebar */
+.sidebarBox {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafb 100%);
+  border: 0;
+  border-radius: 0;
+  flex-direction: column;
+  gap: 6px;
+  height: 100vh;
+  width: 100%;
+  padding: 24px 16px;
+  display: flex;
+  overflow-y: auto;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #4a5568;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 2px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.navItem::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: transparent;
+  transition: background 0.3s ease;
+}
+
+.navItem:hover {
+  background: #edf2f7;
+  color: #667eea;
+  transform: translateX(4px);
+}
+
+.navItem:hover::before {
+  background: #667eea;
+}
+
+.navItemActive {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+  font-weight: 700;
+}
+
+.navItemActive::before {
+  background: white;
+  opacity: 0.8;
+}
